@@ -1,0 +1,270 @@
+body, html
+{
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size:16px;
+  margin:0;
+  padding:0;
+}
+html{
+	height:100%;
+}
+
+.primary-bg, .btn-primary{
+	background:#0d9488;
+}
+.btn-primary{
+	border-color:#0d9488;
+}
+.btn-outline-primary{
+	border-color:#0d9488;
+	color:#0d9488;
+}
+.btn{
+	border-radius: 152px;
+    padding: 10px 20px;
+}
+.btn:hover {
+    background-color: #36ab89;
+    border-color: #36ab89;
+}
+.blackbg
+{
+	background-color:#36ab89 !important;
+}
+.btn-primary1{
+	background-color:#36ab89 !important;
+	color:#fff;
+}
+.btn-primary1:hover{
+	background-color:#0d9488 !important;
+	color:#fff;
+}
+
+.sticky-top{
+	background:#0d9488;
+}
+.nav-link
+{
+	color:#ffffff;
+}
+.nav-link:focus, .nav-link:hover {
+    color: #bbcbca;
+}
+.nav-pills .nav-link.active, .nav-pills .show>.nav-link{
+	background-color: #36ab89;
+}
+
+ #myCarousel{
+	width: 100%;
+    min-height: 100vh;
+    padding: 0;
+    margin: 0;
+}
+.carousel-caption
+{
+text-align: center;
+    bottom: 30%;
+    right: 25%;
+    color: #000;
+    left: 25%;
+}
+.carousel-caption a
+{
+	background: #0d9488;
+    padding: 10px;
+    border-radius: 6px;
+    color: #fff;
+	text-decoration:none;
+	margin-top:20px;
+	display:inline-block;
+}
+
+
+
+/*  Time line */
+.red{
+	color: #dc3545;
+}
+.green{
+	color: #198754;
+}
+.timeline-line {
+      border-left: 4px solid #ccc;
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+    .circle {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 24px;
+      margin: auto;
+    }
+    .down { background-color: #ccc; }
+    .up { background-color: #198754; transform: rotate(0deg);}
+    .timeline-row {
+      position: relative;
+      padding: 2rem 0;
+    }
+    .icon-column {
+      text-align: center;
+	  display:flex;
+    }
+    .line-wrapper {
+      position: relative;
+    }
+	
+	
+	
+.backgroundimg
+{
+	background: #0d9488 url(../images/video-overlay.png);
+    background-position: right;
+    height: 100%;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-position: right;
+}
+
+.plan-card {
+      border: 1px solid #dee2e6;
+      border-radius: 12px;
+      transition: all 0.3s;
+	
+    }
+    .plan-card:hover {
+      box-shadow: 0 0 20px rgba(0,0,0,0.05);
+    }
+    .plan-header {
+      background-color: #0d9488;
+      color: white;
+      border-top-left-radius: 12px;
+      border-top-right-radius: 12px;
+    }
+.feature-list
+	{
+		min-height: 210px;
+	}
+.feature-list li {
+  margin-bottom: 0.75rem;
+}
+
+
+
+
+
+.timeline {
+      position: relative;
+      margin: 50px auto;
+      padding: 2rem 0;
+      max-width: 700px;
+    }
+
+    .timeline::before {
+      content: '';
+      position: absolute;
+      left: 50%;
+      top: 0;
+      transform: translateX(-50%);
+      width: 4px;
+      height: 100%;
+      background-color: #0d9488;
+	      border-radius: 100%;
+    }
+
+    .timeline-item {
+      position: relative;
+      margin: 2rem 0;
+      width: 50%;
+      padding: 1rem;
+    }
+
+    .timeline-item-left {
+      left: 0;
+      text-align: right;
+    }
+
+    .timeline-item-right {
+      left: 50%;
+    }
+
+    .timeline-content {
+      background-color: #fff;
+      padding: 1rem 1.25rem;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.05);
+	  border: 1px solid #ccc;
+    }
+
+    .timeline-dot {
+      position: absolute;
+      top: 1.25rem;
+      left: 0%;
+      transform: translateX(-50%);
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background-color: #0d9488;
+      z-index: 1;
+    }
+.timeline-rightdot
+{
+	left: initial;
+    right: -20px;
+}
+    @media (max-width: 768px) {
+      .timeline::before {
+        left: 12px;
+      }
+
+      .timeline-item,
+      .timeline-item-left,
+      .timeline-item-right {
+        width: 100%;
+        padding-left: 2.5rem;
+        text-align: left;
+      }
+
+      .timeline-dot {
+        left: 12px;
+        transform: none;
+      }
+    }
+	
+	
+.chart-card {
+      background-color: #36ab89;
+      border-radius: 12px;
+      padding: 2rem;
+    }
+    .chart-text h4 {
+      color: white;
+      font-weight: bold;
+    }
+    .legend-box {
+      height: 12px;
+      width: 12px;
+      display: inline-block;
+      margin-right: 6px;
+      border-radius: 3px;
+    }
+	
+	
+#fundChart
+{
+	padding:20px;
+}
+
+footer .border-bottom
+{
+	border-bottom:1px solid #037c72 !important;
+}

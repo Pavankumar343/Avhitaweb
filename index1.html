@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avhita.ai - Your Personal Health Assistant</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc; /* A very light gray for the body */
+        }
+        .dark-teal-bg {
+            background-color: #0d5c63; /* Dark Teal */
+        }
+        .gradient-text {
+            background: linear-gradient(90deg, #4fd1c5, #a7f3d0);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .feature-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+        }
+        .avhita-logo {
+            font-weight: 900;
+            font-size: 2.25rem;
+            letter-spacing: -0.05em;
+            color: white;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Header -->
+    <header id="header" class="dark-teal-bg sticky top-0 z-50 shadow-lg">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <!-- Logo -->
+            <a href="#" class="avhita-logo">
+                avhita
+            </a>
+            <!-- Menu -->
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="#features" class="text-white hover:text-teal-200 transition duration-300">Features</a>
+                <a href="#how-it-works" class="text-white hover:text-teal-200 transition duration-300">How It Works</a>
+                <a href="#ai-advantage" class="text-white hover:text-teal-200 transition duration-300">AI Advantage</a>
+                <a href="#contact" class="text-white hover:text-teal-200 transition duration-300">Contact</a>
+            </div>
+            <!-- CTA Button -->
+            <a href="#" class="hidden md:block bg-white text-teal-700 font-bold py-2 px-6 rounded-full hover:bg-teal-100 transition duration-300">
+                Get the App
+            </a>
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-button" class="md:hidden text-white">
+                <i data-lucide="menu"></i>
+            </button>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+            <a href="#features" class="block py-2 text-white">Features</a>
+            <a href="#how-it-works" class="block py-2 text-white">How It Works</a>
+            <a href="#ai-advantage" class="block py-2 text-white">AI Advantage</a>
+            <a href="#contact" class="block py-2 text-white">Contact</a>
+            <a href="#" class="block mt-4 bg-white text-teal-700 font-bold py-2 px-4 rounded-full text-center">Get the App</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="dark-teal-bg text-white">
+            <div class="container mx-auto px-6 py-20 md:py-32 text-center">
+                <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-4">Proactive Health, Personalized for You.</h1>
+                <p class="text-lg md:text-xl text-teal-200 max-w-3xl mx-auto mb-8">
+                    Avhita combines a life-saving wearable ECG with a powerful AI health assistant to put you in complete control of your well-being.
+                </p>
+                <div class="flex justify-center space-x-4">
+                    <a href="#features" class="bg-white text-teal-700 font-bold py-3 px-8 rounded-full hover:bg-teal-100 transition duration-300 text-lg">
+                        Explore Features
+                    </a>
+                    <a href="#" class="border-2 border-white text-white font-bold py-3 px-8 rounded-full hover:bg-white hover:text-teal-700 transition duration-300 text-lg">
+                        Watch Demo
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Banner 1: Wearable ECG & Real-time Alerts -->
+        <section id="features" class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="flex flex-col md:flex-row items-center gap-12">
+                    <div class="md:w-1/2">
+                        <div class="bg-teal-50 p-8 rounded-3xl shadow-md">
+                           <img src="https://placehold.co/600x400/0d5c63/FFFFFF?text=ECG+Illustration" alt="Illustration of a person wearing an ECG sensor with data flowing to the cloud" class="rounded-2xl w-full">
+                        </div>
+                    </div>
+                    <div class="md:w-1/2">
+                        <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">24/7 Heart Monitoring, Instant Peace of Mind.</h2>
+                        <p class="text-gray-600 mb-6 text-lg">Our wearable ECG sensor continuously monitors your heart's health. It's discreet, comfortable, and designed for everyday life.</p>
+                        <div class="space-y-4">
+                            <div class="flex items-start">
+                                <i data-lucide="activity" class="text-teal-500 w-8 h-8 mr-4 mt-1"></i>
+                                <div>
+                                    <h3 class="font-semibold text-xl">Detect Abnormalities</h3>
+                                    <p class="text-gray-500">The sensor captures medical-grade ECG data, identifying potential irregularities like arrhythmias before they become critical.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <i data-lucide="cloud-upload" class="text-teal-500 w-8 h-8 mr-4 mt-1"></i>
+                                <div>
+                                    <h3 class="font-semibold text-xl">Secure Cloud Sync</h3>
+                                    <p class="text-gray-500">Data is instantly and securely pushed to the Avhita cloud for analysis by our advanced AI.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <i data-lucide="siren" class="text-teal-500 w-8 h-8 mr-4 mt-1"></i>
+                                <div>
+                                    <h3 class="font-semibold text-xl">Life-Saving Alerts</h3>
+                                    <p class="text-gray-500">If a critical event is detected, you and your designated contacts are alerted immediately, enabling swift action.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Banner 2: Consolidated Health Records -->
+        <section id="how-it-works" class="py-20 bg-gray-50">
+            <div class="container mx-auto px-6">
+                 <div class="flex flex-col md:flex-row-reverse items-center gap-12">
+                    <div class="md:w-1/2">
+                        <div class="bg-teal-50 p-8 rounded-3xl shadow-md">
+                           <img src="https://placehold.co/600x400/0d5c63/FFFFFF?text=Health+Record+UI" alt="Screenshot of the Avhita app showing a consolidated health record" class="rounded-2xl w-full">
+                        </div>
+                    </div>
+                    <div class="md:w-1/2">
+                        <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Your Complete Health Story, Finally in One Place.</h2>
+                        <p class="text-gray-600 mb-6 text-lg">Stop chasing paperwork. Avhita seamlessly consolidates your medical records from all your care providers into a single, intelligent, and easy-to-understand chart.</p>
+                        <ul class="space-y-4 text-gray-600">
+                            <li class="flex items-center"><i data-lucide="check-circle-2" class="text-green-500 w-6 h-6 mr-3"></i>Connect with any provider, clinic, or lab.</li>
+                            <li class="flex items-center"><i data-lucide="check-circle-2" class="text-green-500 w-6 h-6 mr-3"></i>See your full history of diagnoses, medications, and lab results.</li>
+                            <li class="flex items-center"><i data-lucide="check-circle-2" class="text-green-500 w-6 h-6 mr-3"></i>Share your up-to-date record with any doctor, anytime.</li>
+                            <li class="flex items-center"><i data-lucide="check-circle-2" class="text-green-500 w-6 h-6 mr-3"></i>You own and control your data, always.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Banner 3: AI Predictive Analysis -->
+        <section id="ai-advantage" class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center max-w-3xl mx-auto mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">From Reactive to Predictive Healthcare</h2>
+                    <p class="text-gray-600 text-lg">Avhita's AI doesn't just store your data—it learns from it. Our predictive models analyze your complete health profile to help you stay ahead of potential issues.</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Card 1 -->
+                    <div class="feature-card bg-gray-50 p-8 rounded-2xl text-center">
+                        <div class="bg-teal-100 text-teal-600 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-6">
+                            <i data-lucide="brain-circuit" class="w-8 h-8"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Predictive Insights</h3>
+                        <p class="text-gray-600">Identifies hidden patterns and risk factors in your health data, flagging potential concerns before they escalate.</p>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="feature-card bg-gray-50 p-8 rounded-2xl text-center">
+                         <div class="bg-teal-100 text-teal-600 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-6">
+                            <i data-lucide="shield-check" class="w-8 h-8"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Preventative Care Plans</h3>
+                        <p class="text-gray-600">Receive personalized, actionable recommendations for lifestyle, diet, and check-ups to proactively manage your health.</p>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="feature-card bg-gray-50 p-8 rounded-2xl text-center">
+                         <div class="bg-teal-100 text-teal-600 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-6">
+                            <i data-lucide="trending-up" class="w-8 h-8"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Track Your Progress</h3>
+                        <p class="text-gray-600">Visualize how your health metrics improve over time as you follow your personalized care plan.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Footer -->
+        <footer id="contact" class="dark-teal-bg text-white">
+            <div class="container mx-auto px-6 py-12">
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div>
+                        <h3 class="avhita-logo text-3xl mb-2">avhita</h3>
+                        <p class="text-teal-200">Your personal health assistant.</p>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-lg mb-4">Quick Links</h4>
+                        <ul class="space-y-2">
+                            <li><a href="#features" class="text-teal-200 hover:text-white">Features</a></li>
+                            <li><a href="#how-it-works" class="text-teal-200 hover:text-white">How It Works</a></li>
+                            <li><a href="#ai-advantage" class="text-teal-200 hover:text-white">AI Advantage</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-lg mb-4">Follow Us</h4>
+                        <div class="flex space-x-4">
+                            <a href="#" class="text-teal-200 hover:text-white"><i data-lucide="twitter"></i></a>
+                            <a href="#" class="text-teal-200 hover:text-white"><i data-lucide="linkedin"></i></a>
+                            <a href="#" class="text-teal-200 hover:text-white"><i data-lucide="facebook"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="border-t border-teal-700 mt-8 pt-6 text-center text-teal-300 text-sm">
+                    <p>&copy; 2024 Avhita.ai. All Rights Reserved.</p>
+                </div>
+            </div>
+        </footer>
+
+    </main>
+
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                // Ensure the href is not just '#'
+                if (href && href.length > 1) {
+                    e.preventDefault();
+                    const targetElement = document.querySelector(href);
+                    if (targetElement) {
+                        targetElement.scrollIntoView({
+                            behavior: 'smooth'
+                        });
+                    }
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>

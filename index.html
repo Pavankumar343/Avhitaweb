@@ -1,0 +1,567 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Avhita ECG</title>
+	<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+	<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+	<link rel="stylesheet" href="css/style.css">
+
+  </head>
+  <body>
+    
+	<!--- header Start----> 
+	
+	
+	<header class="navbar navbar-expand-lg bd-navbar sticky-top p-3"> 
+
+		<nav id="navbar-example2" class="container-xxl bd-gutter flex-wrap flex-lg-nowrap">
+		<a class="navbar-brand fw-bold text-white fs-4" href="#"><img src="images/logo.png" width="200"/></a>
+		<ul class="nav nav-pills">
+		<li class="nav-item">
+		<a class="nav-link" href="#scrollspyHeading1">Vision</a>
+		</li>
+		<li class="nav-item">
+		<a class="nav-link" href="#scrollspyHeading2">How It Works</a>
+		</li>
+		<li class="nav-item">
+		<a class="nav-link" href="#scrollspyHeading3">Features</a>
+		</li>
+		<li class="nav-item">
+		<a class="nav-link" href="#scrollspyHeading4">Opportunity</a>
+		</li>
+		<li class="nav-item">
+		<a class="nav-link" href="#scrollspyHeading5">Business Model</a>
+		</li>
+		<li class="nav-item">
+		<a class="nav-link" href="#scrollspyHeading6">Roadmap</a>
+		</li>
+		<!--<li class="nav-item dropdown">
+		<a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" role="button" aria-expanded="false">Dropdown</a>
+		<ul class="dropdown-menu">
+		<li><a class="dropdown-item" href="#scrollspyHeading3">Third</a></li>
+		<li><a class="dropdown-item" href="#scrollspyHeading4">Fourth</a></li>
+		<li><hr class="dropdown-divider"></li>
+		<li><a class="dropdown-item" href="#scrollspyHeading5">Fifth</a></li>
+		</ul>
+		</li>-->
+		</ul>
+		</nav>
+	</header>
+	
+		<!---- Header End ------>
+	
+	
+	
+	<!--- Hero Slider Start----> 
+	<div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="images/slider.jpg" class="d-block w-100" alt="slider">
+      <div class="carousel-caption d-none d-md-block">
+        <h1 class="fw-bold fs-1">Your Personal Health Command Center.</h1>
+        <p>Synapse Health unifies your medical history, syncs with your providers, and uses predictive analytics to put you in control of your health journey.</p>
+		<button class="btn btn-primary mt-4" type="button">Join Our Seed Round</button> 
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="images/slider1.jpg" class="d-block w-100" alt="slider">
+      <div class="carousel-caption d-none d-md-block">
+         <h1 class="fw-bold fs-1">Your Personal Health Command Center.</h1>
+        <p>Synapse Health unifies your medical history, syncs with your providers, and uses predictive analytics to put you in control of your health journey.</p>
+		<button class="btn btn-primary mt-4" type="button">Join Our Seed Round</button> 
+      </div>
+    </div>
+
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+	
+<!--- Hero Slider End----> 
+		
+		
+		<div data-bs-spy="scroll" data-bs-target="#navbar-example2" data-bs-offset="0" class="scrollspy-example" tabindex="0">
+		
+<!--- About Section Start---->
+		
+	<div id="scrollspyHeading1" class="container px-4 py-5"> 
+	
+	
+	<div class="container py-5">
+	<div class="text-center mb-5">
+	<h2 class="fw-bold">Avhita ECG</h2>
+	<p class="text-muted">Make a big impact with our Avhita Health professional slides and charts</p>
+	</div>
+
+  <div class="position-relative">
+    <div class="timeline-line"></div>
+
+    <!-- Repeat for 2 items -->
+    <div class="row timeline-row align-items-center">
+      <div class="col-md-5 text-md-end">
+	    <h2 class="fw-bold mb-5 red">The Problem</h2>
+        <h5 class="fw-bold">Fragmented Records</h5>
+        <p class="text-muted">Your health history is scattered across different doctors, hospitals, and labs, forcing you to start from scratch at every new visit.</p>
+      </div>
+      <div class="col-md-2 icon-column">
+        <!--<div class="circle down">↓</div>
+        <div class="circle up">↑</div>-->
+		<div class="circle down"></div>
+      </div>
+      <div class="col-md-5">
+		 <h2 class="fw-bold mb-5 green">The Solution</h2>
+        <h5 class="fw-bold">One Person, One Chart</h5>
+        <p class="text-muted">Your complete, lifelong health record, accessible anytime, anywhere. We centralize your entire medical history into one intuitive interface.</p>
+      </div>
+    </div>
+
+    <div class="row timeline-row align-items-center">
+      <div class="col-md-5 text-md-end">
+        <h5 class="fw-bold">Patient Disempowerment</h5>
+        <p class="text-muted">Patients have little to no control over their own medical data. Accessing and sharing your complete chart is nearly impossible.</p>
+      </div>
+       <div class="col-md-2 icon-column">
+      <!--<div class="circle down">↓</div>
+        <div class="circle up">↑</div>-->
+		<div class="circle down"></div>
+      </div>
+      <div class="col-md-5">
+        <h5 class="fw-bold">Seamless Provider Sync</h5>
+        <p class="text-muted">Authorize providers to access and update your universal chart in real-time. No more redundant tests or lost information.</p>
+      </div>
+    </div>
+
+    <div class="row timeline-row align-items-center">
+      <div class="col-md-5 text-md-end">
+        <h5 class="fw-bold">Reactive, Not Proactive</h5>
+        <p class="text-muted">The system treats sickness, not wellness. We wait for symptoms instead of identifying risks before they become critical problems.</p>
+      </div>
+       <div class="col-md-2 icon-column">
+      <!--<div class="circle down">↓</div>
+        <div class="circle up">↑</div>-->
+		<div class="circle down"></div>
+      </div>
+      <div class="col-md-5">
+        <h5 class="fw-bold">Predictive & Proactive</h5>
+        <p class="text-muted">Our intelligent engine analyzes your health data to identify potential risks and empower you to make better-informed decisions.</p>
+      </div>
+    </div>
+
+    <!-- End of repeat -->
+
+	</div>
+	</div>
+
+	</div>
+			
+<!--- About Section End---->
+		
+	<!--- How It Works Start---->
+	<div id="scrollspyHeading2" class="primary-bg text-white pt-5 backgroundimg">
+	<div class="container px-4 py-5" id="featured-3"> 
+			<div>
+			<h2 class="pb-2 fw-bold">How It Works</h2>
+			<p>Our platform simplifies health data management into three intuitive steps. Click on each step to learn more about how we put you in control of your health information.</p>
+			</div>
+	<div class="row g-4 py-5 row-cols-1 row-cols-lg-3"> 
+
+		<div class="feature col"> 
+		<div class="feature-icon d-inline-flex align-items-center justify-content-center fs-2 mb-3">
+		<img src="images/aggregate_your_data.png" width="100px"/>
+		</div> 
+		<h5 class="fw-bold text-white">Aggregate Your Data</h3> 
+		<p>Securely connect to your existing patient portals from hospitals, labs, and pharmacies. You can also upload past documents. Synapse intelligently organizes everything into one unified, easy-to-navigate timeline.</p> 
+		</div>
+		
+		<div class="feature col"> 
+		<div class="feature-icon d-inline-flex align-items-center justify-content-center fs-2 mb-3">
+			<img src="images/Connect_your_care_team.png" width="134px"/>
+		</div> 
+		<h5 class="fw-bold text-white">Connect Your Care Team</h3> 
+		<p>Invite your doctors, specialists, and therapists to your Synapse network. With your explicit permission, they can view your complete history and post updates directly to your universal chart after each visit.</p> 
+		</div>
+		
+		<div class="feature col"> 
+		<div class="feature-icon d-inline-flex align-items-center justify-content-center fs-2 mb-3">
+			<img src="images/activate_predictive_insights.png" width="96px"/>
+		</div> 
+		<h5 class="fw-bold text-white">Activate Predictive Insights</h3> 
+		<p>Our AI analyzes your unified record—including genetics, lab trends, and lifestyle data—to generate personalized health forecasts and actionable alerts for you and your care team, shifting your care from reactive to proactive.</p> 
+		</div>
+		
+	</div> 
+	</div>
+	</div>
+			
+	<!--- How It Works Start---->	
+		
+		
+	<!--- A Powerful Suite of Features Start---->	
+
+	<div id="scrollspyHeading3" class="pt-5">
+	<div class="container px-4 py-5" id="featured-3"> 
+			<div class="">
+			<h2 class="pb-2 fw-bold">A Powerful Suite of Features</h2>
+			<p>Our platform simplifies health data management into three intuitive steps. Click on each step to learn more about how we put you in control of your health information.</p>
+			</div>
+	<div class="row g-4 py-5 row-cols-1 row-cols-lg-3"> 
+
+		<div class="col d-flex align-items-start"> 
+		<div class="icon-square text-body-emphasis d-inline-flex align-items-center justify-content-center fs-4 flex-shrink-0 me-3">
+		<img src="images/Unified_health_record.png" width="40px"/>
+		</div> 
+		<div>
+		<h5>Unified Health Record</h3> 
+		<p>A comprehensive view of your conditions, medications, allergies, lab results, and visit summaries.</p> 
+		</div>
+		</div>
+		
+		<div class="col d-flex align-items-start"> 
+		<div class="icon-square text-body-emphasis bg-body-secondary d-inline-flex align-items-center justify-content-center fs-4 flex-shrink-0 me-3">
+		<img src="images/Unified_health_record.png" width="40px"/>
+		</div> 
+		<div>
+		<h5>Provider Hub</h3> 
+		<p>A secure portal for your care team to collaborate, eliminating information silos.</p> 
+		</div>
+		</div>
+		
+		<div class="col d-flex align-items-start"> 
+		<div class="icon-square text-body-emphasis bg-body-secondary d-inline-flex align-items-center justify-content-center fs-4 flex-shrink-0 me-3">
+		<img src="images/Unified_health_record.png" width="40px"/>
+		</div> 
+		<div>
+		<h5>Predictive Insights Engine</h3> 
+		<p>Identifies potential risks for conditions like diabetes and heart disease, with personalized recommendations.</p> 
+		</div>
+		</div>
+		
+		<div class="col d-flex align-items-start"> 
+		<div class="icon-square text-body-emphasis bg-body-secondary d-inline-flex align-items-center justify-content-center fs-4 flex-shrink-0 me-3">
+		<img src="images/Unified_health_record.png" width="40px"/>
+		</div> 
+		<div>
+		<h5>Appointment Management</h3> 
+		<p>Smart reminders for appointments, prescription refills, and medication schedules.</p> 
+		</div>
+		</div>
+		
+		<div class="col d-flex align-items-start"> 
+		<div class="icon-square text-body-emphasis bg-body-secondary d-inline-flex align-items-center justify-content-center fs-4 flex-shrink-0 me-3">
+		<img src="images/Unified_health_record.png" width="40px"/>
+		</div> 
+		<div>
+		<h5>Secure & Private</h3> 
+		<p>You own your data. We use bank-level encryption and give you granular control over sharing.</p> 
+		</div>
+		</div>
+		
+		<div class="col d-flex align-items-start"> 
+		<div class="icon-square text-body-emphasis bg-body-secondary d-inline-flex align-items-center justify-content-center fs-4 flex-shrink-0 me-3">
+		<img src="images/Unified_health_record.png" width="40px"/>
+		</div> 
+		<div>
+		<h5>Family & Caregiver Access</h3> 
+		<p>Securely share access with family members or caregivers to help manage your health journey together.</p> 
+		</div>
+		</div>
+		
+	</div> 
+	</div>
+	</div>
+		
+	
+	<!--- A Powerful Suite of Features End---->	
+	
+	
+	
+	<!--- The Market Opportunity Start---->	
+
+		<div id="scrollspyHeading4" class="pt-5 bg-light">
+	<div class="container px-4 py-5" id="featured-3"> 
+	<div class="">
+	<h2 class="pb-2 fw-bold">The Market Opportunity</h2>
+	<p>The digital health market is experiencing explosive growth, driven by a fundamental shift towards patient-centric care. Patients now demand tools that provide control, transparency, and convenience—Synapse Health is built to lead this transformation.</p>
+	</div>
+			
+	<div class="card shadow-sm">
+	<div class="card-body">
+	<canvas id="marketChart" height="120"></canvas>
+	</div>
+	</div>
+
+
+	
+	</div>
+	</div>
+		
+	
+	<!--- The Market Opportunity End---->	
+	
+	
+	<!--- Our Business Model Start---->	
+
+	<div id="scrollspyHeading5" class="pt-5">
+	<div class="container px-4 py-5"> 
+		<div class="">
+		<h2 class="pb-2 fw-bold">Our Business Model</h2>
+		<p>We utilize a freemium subscription model designed to onboard users easily while offering powerful premium features for those who want to fully unlock their health potential.</p>
+		</div>
+		
+		<div class="container py-5">
+
+  <div class="row g-4 justify-content-center">
+    <!-- Free Tier -->
+    <div class="col-md-5">
+      <div class="plan-card">
+        <div class="plan-header text-center py-4">
+          <h4 class="mb-1">Free Tier</h4>
+          <p class="mb-0 fw-light">Perfect for getting started</p>
+        </div>
+        <div class="p-4">
+          <h3 class="fw-bold">$0<span class="fs-6 fw-normal">/mo</span></h3>
+          <ul class="feature-list list-unstyled mt-3">
+            <li>✔️ Manual data upload</li>
+            <li>✔️ Store up to 100 medical documents</li>
+            <li>✔️ Connect with up to 2 providers</li>
+            <li>✔️ Basic medication reminders</li>
+          </ul>
+          <div class="d-grid mt-4">
+            <a href="#" class="btn btn-outline-primary">Get Started</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Premium Tier -->
+    <div class="col-md-5">
+      <div class="plan-card border-2">
+        <div class="plan-header text-center py-4 blackbg">
+          <h4 class="mb-1">Premium Tier</h4>
+          <p class="mb-0 fw-light">Best for proactive health tracking</p>
+        </div>
+        <div class="p-4">
+          <h3 class="fw-bold">$14.99<span class="fs-6 fw-normal">/mo</span></h3>
+          <ul class="feature-list list-unstyled mt-3">
+            <li>✔️ Everything in Free Tier</li>
+            <li>✔️ Unlimited automated data aggregation</li>
+            <li>✔️ Unlimited document storage & providers</li>
+            <li>✔️ Predictive Health Insights & Alerts</li>
+            <li>✔️ Advanced appointment management</li>
+            <li>✔️ Family & Caregiver access</li>
+          </ul>
+          <div class="d-grid mt-4">
+            <a href="#" class="btn btn-primary1">Upgrade Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+		
+	</div>
+	</div>
+	<!--- Our Business Model End---->	
+	
+	
+	<!--- Our Business Model Start---->	
+
+	<div id="scrollspyHeading6" class="pt-5 bg-light">
+	<div class="container px-4 py-5"> 
+		<div class="">
+		<h2 class="pb-2 fw-bold">Our Strategic Roadmap</h2>
+		<p>We utilize a freemium subscription model designed to onboard users easily while offering powerful premium features for those who want to fully unlock their health potential.</p>
+		</div>
+		
+		<div class="timeline">
+
+  <div class="timeline-item timeline-item-right">
+    <div class="timeline-dot"></div>
+    <div class="timeline-content">
+      <h6 class="fw-bold">Q4 2025 - Public Launch</h6>
+	   <p class="mb-0 small text-muted">Full public launch of the Synapse Health app on both iOS and Android platforms.</p>
+    </div>
+  </div>
+
+  <div class="timeline-item timeline-item-left">
+    <div class="timeline-dot timeline-rightdot"></div>
+    <div class="timeline-content">
+      <h6 class="fw-bold">Q2 2026 - Wearable Integration</h6>
+      <p class="mb-0 small text-muted">
+        Integration with major wearable devices like Apple Watch, Fitbit, and Garmin to incorporate real-time lifestyle data.
+      </p>
+    </div>
+  </div>
+
+  <div class="timeline-item timeline-item-right">
+    <div class="timeline-dot"></div>
+    <div class="timeline-content">
+      <h6 class="fw-bold">Q4 2026 - Advanced Genetic Module</h6>
+	  <p class="mb-0 small text-muted">Launch of an advanced module for incorporating genetic data to enhance the accuracy of our predictive insights.</p>
+    </div>
+  </div>
+
+  <div class="timeline-item timeline-item-left">
+    <div class="timeline-dot timeline-rightdot"></div>
+    <div class="timeline-content">
+      <h6 class="fw-bold">2027 – Enterprise Expansion</h6>
+	  <p class="mb-0 small text-muted">Expansion into B2B solutions, offering corporate wellness programs to enterprise clients.</p>
+    </div>
+  </div>
+
+</div>
+		
+</div>
+
+	
+	<div class="container my-5">
+  <div class="row chart-card align-items-center shadow-lg">
+    <div class="col-md-9 chart-text text-white">
+      <h4>The Ask: $750,000 Seed Funding</h4>
+      <p>To accelerate development, drive user acquisition, and build our network of healthcare partners.</p>
+
+      <h6 class="mt-4">Use of Funds Breakdown:</h6>
+      <ul class="list-unstyled">
+        <li><span class="legend-box" style="background-color:#10b981;"></span> <strong>40%</strong> – Product Development</li>
+        <li><span class="legend-box" style="background-color:#f97316;"></span> <strong>35%</strong> – Marketing & User Acquisition</li>
+        <li><span class="legend-box" style="background-color:#06b6d4;"></span> <strong>15%</strong> – Provider Outreach</li>
+        <li><span class="legend-box" style="background-color:#8b5cf6;"></span> <strong>10%</strong> – Operations & Compliance</li>
+      </ul>
+    </div>
+    <div class="col-md-3 text-center">
+      <canvas id="fundChart" width="200" height="200"></canvas>
+    </div>
+  </div>
+</div>
+
+	</div>
+	
+	<div class="primary-bg text-white">
+	<div class="container"> 
+	<footer class="py-3 my-4"> 
+	<ul class="nav justify-content-center border-bottom pb-3 mb-3"> 
+	<li class="nav-item">
+		<a class="nav-link" href="#scrollspyHeading1">Vision</a>
+		</li>
+		<li class="nav-item">
+		<a class="nav-link" href="#scrollspyHeading2">How It Works</a>
+		</li>
+		<li class="nav-item">
+		<a class="nav-link" href="#scrollspyHeading3">Features</a>
+		</li>
+		<li class="nav-item">
+		<a class="nav-link" href="#scrollspyHeading4">Opportunity</a>
+		</li>
+		<li class="nav-item">
+		<a class="nav-link" href="#scrollspyHeading5">Business Model</a>
+		</li>
+		<li class="nav-item">
+		<a class="nav-link" href="#scrollspyHeading6">Roadmap</a>
+		</li>
+	</ul> 
+	<p class="text-center text-white">© 2025 Avhita ECG</p> 
+	</footer> 
+	</div>
+	</div>
+	
+	
+	<script>
+	 // Fund Chart
+  const fundCtx = document.getElementById('fundChart');
+  new Chart(fundCtx, {
+    type: 'doughnut',
+    data: {
+      labels: [
+        'Product Development',
+        'Marketing & User Acquisition',
+        'Provider Outreach',
+        'Operations & Compliance'
+      ],
+      datasets: [{
+        data: [40, 35, 15, 10],
+        backgroundColor: [
+          '#10b981',
+          '#f97316',
+          '#06b6d4',
+          '#8b5cf6'
+        ],
+        borderWidth: 2,
+        borderColor: '#f9fafb',
+        hoverOffset: 10
+      }]
+    },
+    options: {
+      cutout: '60%',
+      plugins: {
+        legend: {
+          display: false
+        }
+      }
+    }
+  });
+
+  // Market Growth Chart
+  const marketCtx = document.getElementById('marketChart').getContext('2d');
+  const marketChart = new Chart(marketCtx, {
+    type: 'line',
+    data: {
+      labels: ['2020', '2021', '2022', '2023', '2024', '2025', '2026', '2027', '2028'],
+      datasets: [{
+        label: 'Market Size (in Billion USD)',
+        data: [280, 320, 375, 420, 480, 530, 590, 630, 660],
+        borderColor: '#0d9488',
+        backgroundColor: 'rgba(13, 148, 136, 0.1)',
+        fill: true,
+        tension: 0.3,
+        pointBackgroundColor: '#0d9488',
+        pointRadius: 5
+      }]
+    },
+    options: {
+      responsive: true,
+      plugins: {
+        legend: {
+          display: true
+        },
+        tooltip: {
+          mode: 'index',
+          intersect: false
+        }
+      },
+      scales: {
+        y: {
+          beginAtZero: false,
+          title: {
+            display: true,
+            text: 'USD (Billions)'
+          }
+        },
+        x: {
+          title: {
+            display: true,
+            text: 'Year'
+          }
+        }
+      }
+    }
+  });
+	
+	</script>
+	
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.min.js" integrity="sha384-7qAoOXltbVP82dhxHAUje59V5r2YsVfBafyUDxEdApLPmcdhBPg1DKg1ERo0BZlK" crossorigin="anonymous"></script>
+  </body>
+</html>
